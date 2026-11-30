@@ -6,7 +6,7 @@ Visitors open a web page on their phone, enter their name, tick a consent box an
 
 | Upload page (phone) | Display page (TV) |
 | --- | --- |
-| ![Upload page: new visit, visitor code, returning visit](docs/upload-page.png) | ![Display page: idle screen and a photo playing](docs/display-page.png) |
+| ![Upload page: new visit, visitor code, returning visit](docs/up1.png) (docs/up2.png) (docs/up3.png) | ![Display page: idle screen and a photo playing](docs/display.png) |
 
 ## How it works
 
